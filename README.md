@@ -56,14 +56,19 @@ Draw.MolsToGridImage([mol1, mol2], highlightAtomLists=[mol1_hal, mol2_hal], mols
 
 ```
 @article{Shiokawa2025,
-  title = {GESim: Ultrafast Graph-Based Molecular Similarity Calculation via von Neumann Graph Entropy},
-  url = {http://dx.doi.org/10.26434/chemrxiv-2025-gm6vk},
-  DOI = {10.26434/chemrxiv-2025-gm6vk},
-  publisher = {American Chemical Society (ACS)},
+  title = {GESim: ultrafast graph-based molecular similarity calculation via von Neumann graph entropy},
+  volume = {17},
+  ISSN = {1758-2946},
+  url = {http://dx.doi.org/10.1186/s13321-025-01003-6},
+  DOI = {10.1186/s13321-025-01003-6},
+  number = {1},
+  journal = {Journal of Cheminformatics},
+  publisher = {Springer Science and Business Media LLC},
   author = {Shiokawa, Hiroaki and Ishida, Shoichi and Terayama, Kei},
   year = {2025},
-  month = jan 
+  month = apr 
 }
+
 ```
 
 ## Contact
